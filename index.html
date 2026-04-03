@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sipsy - Sip the Spark</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cursor Follower for "Spark" effect -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav class="navbar">
+        <div class="logo">SIPSY <p>sip the <span style="color: red">spark</span></p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Flavors</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="shop-btn">Shop Now</button>
+        <div class="menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">SIP THE <span class="spark-text">SPARK</span></h1>
+            <p class="hero-subtitle">Unleash the fizz. Taste the future.</p>
+            <div class="cta-group">
+                <a href="#products" class="btn primary-btn">Explore Flavors</a>
+                <a href="#experience" class="btn secondary-btn">Watch Video</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <!-- CSS Art Can / Placeholder for high-res asset -->
+            <div class="can-container floating">
+                <div class="can">
+                    <div class="can-label">SIPSY</div>
+                </div>
+                <div class="bubbles">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="arrow"></div>
+        </div>
+    </header>
+
+    <section id="products" class="products">
+        <h2 class="section-title">CHOOSE YOUR <span class="accent">VIBE</span></h2>
+
+        <div class="product-slider">
+            <!-- Classic Red -->
+            <div class="product-card" data-color="#F40009">
+                <div class="card-bg"></div>
+                <div class="card-visual">⚪</div>
+                <h3>LitchiLime</h3>
+                <p>The original intense refreshment.</p>
+                <button class="card-btn">Taste It</button>
+            </div>
+
+            <!-- Electric Blue -->
+            <div class="product-card" data-color="#0066FF">
+                <div class="card-bg"></div>
+                <div class="card-visual">🔴</div>
+                <h3>StawberryLime</h3>
+                <p>Shocking berry fusion</p>
+                <button class="card-btn">Taste It</button>
+            </div>
+
+            <!-- Lime Green -->
+            <div class="product-card" data-color="#00CC44">
+                <div class="card-bg"></div>
+                <div class="card-visual">🟢</div>
+                <h3>Lime</h3>
+                <p>Zesty citrus explosion.</p>
+                <button class="card-btn">Taste It</button>
+            </div>
+            <div class="product-card" data-color="#00CC44">
+                <div class="card-bg"></div>
+                <div class="card-visual">🔴</div>
+                <h3>Classic Cola</h3>
+                <p>The timeless favorite.</p>
+                <button class="card-btn">Taste It</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-content">
+                REFRESH • RECHARGE • REIGNITE • SIPSY • REFRESH • RECHARGE • REIGNITE • SIPSY •
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+                REFRESH • RECHARGE • REIGNITE • SIPSY • REFRESH • RECHARGE • REIGNITE • SIPSY •
+            </div>
+        </div>
+    </section>
+
+    <section class="about-grid">
+        <div class="grid-item text-box">
+            <h3>Zero Sugar.</h3>
+            <h3>100% Spark.</h3>
+            <p>Crafted for the bold. We removed the guilt but kept the glory.</p>
+        </div>
+        <div class="grid-item visual-box">
+            <div class="circle-anim"></div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>SIPSY</h2>
+                <p>Sip the spark.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="https://www.sipsyindia.com">Website</a>
+            </div>
+            <div class="footer-form">
+                <input type="email" placeholder="Join the club">
+                <button>→</button>
+            </div>
+        </div>
+        <div class="footer-bar">
+            &copy; 2024 Sipsy Beverages. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
